@@ -12,3 +12,5 @@ npm run dev
 ## Build and test
 
 Run `npm run build` to build the site into `dist/`. Run `npm test` to run the test suite.
+
+##Test
