@@ -2,7 +2,7 @@ import { useState } from "react";
 import { MapPin, Mail, Clock, Send, CheckCircle } from "lucide-react";
 
 const contactInfo = {
-  company: "BrajBuzz Tech",
+  company: "R-BrajBuzz Tech",
   address: "Chicago, USA",
   email: "collaboration@brajbuzztech.com",
   hours: "Mon - Fri: 9:00 AM - 6:00 PM IST",
@@ -47,7 +47,7 @@ export const ContactSection = () => {
     if (validateForm()) {
       // Construct WhatsApp message
       const whatsappNumber = "919634359003"; //  9634359003
-      const whatsappMessage = `*New Contact Form Submission - BrajBuzz Tech*
+      const whatsappMessage = `*New Contact Form Submission - ${contactInfo.company}*
 
 *Name:* ${formData.name}
 *Email:* ${formData.email}

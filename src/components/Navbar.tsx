@@ -6,6 +6,7 @@ const navItems = [
   { label: "Home", href: "#home" },
   { label: "Our Story", href: "#story" },
   { label: "YouTube", href: "#youtube" },
+  { label: "FAQ", href: "#faq" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -63,15 +64,15 @@ export const Navbar = () => {
           >
             {/* Circular Logo */}
             <img 
-              src="/images/logo.png"
-              alt="BrajBuzz Tech Logo"
+              src="/images/r-brajbuzz-tech.png"
+              alt=""
               className="h-8 w-8 md:h-10 md:w-10 object-contain flex-shrink-0 rounded-full border-2 border-gray-200/50 bg-white/20 p-0.5 shadow-sm hover:shadow-md transition-shadow"
               loading="lazy"
             />
             {/* Text — single line */}
-            <div className="flex items-center gap-1">
+            <div className="flex items-center gap-1 whitespace-nowrap">
               <span className="font-serif text-lg md:text-xl font-bold text-blue-600 tracking-tight leading-none">
-                BrajBuzz
+                R-BrajBuzz
               </span>
               <span className="font-sans text-lg md:text-xl font-bold text-[#FF0000] tracking-tight leading-none">
                 Tech

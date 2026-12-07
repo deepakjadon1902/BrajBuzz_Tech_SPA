@@ -6,6 +6,7 @@ const footerLinks = {
     { label: "Home", href: "#home" },
     { label: "Our Story", href: "#story" },
     { label: "YouTube", href: "#youtube" },
+    { label: "FAQ", href: "#faq" },
     { label: "Contact Us", href: "#contact" },
   ],
   legal: [
@@ -44,7 +45,7 @@ export const Footer = () => {
             {/* Brand */}
             <div className="md:col-span-2">
               <h3 className="font-display text-2xl font-bold mb-4">
-                BrajBuzz Tech
+                R-BrajBuzz Tech
               </h3>
               <p className="text-primary-foreground/70 max-w-md mb-6">
                 Your money, your choice, our honest opinion. We test technology
@@ -108,7 +109,7 @@ export const Footer = () => {
           {/* Bottom Bar */}
           <div className="border-t border-primary-foreground/10 mt-12 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
             <p className="text-sm text-primary-foreground/60">
-              © {new Date().getFullYear()} BrajBuzz Tech. All rights reserved.
+              © {new Date().getFullYear()} R-BrajBuzz Tech. All rights reserved.
             </p>
             <p className="text-sm text-primary-foreground/60">
               Made with passion for honest tech journalism
@@ -140,7 +141,7 @@ export const Footer = () => {
                 </h2>
                 <div className="prose prose-sm max-w-none text-muted-foreground">
                   <p className="mb-4">
-                    Welcome to BrajBuzz Tech. By accessing our website and services,
+                    Welcome to R-BrajBuzz Tech. By accessing our website and services,
                     you agree to these terms.
                   </p>
                   <h3 className="text-foreground font-semibold mt-6 mb-2">
@@ -155,9 +156,8 @@ export const Footer = () => {
                     2. Intellectual Property
                   </h3>
                   <p className="mb-4">
-                    All content, logos, and branding are the property of BrajBuzz
-                    Tech. You may not reproduce or distribute our content without
-                    permission.
+                    All content, logos, and branding are the property of R-BrajBuzz Tech.
+                    You may not reproduce or distribute our content without permission.
                   </p>
                   <h3 className="text-foreground font-semibold mt-6 mb-2">
                     3. Disclaimer
@@ -183,7 +183,7 @@ export const Footer = () => {
                 </h2>
                 <div className="prose prose-sm max-w-none text-muted-foreground">
                   <p className="mb-4">
-                    At BrajBuzz Tech, we value your privacy. This policy explains
+                    At R-BrajBuzz Tech, we value your privacy. This policy explains
                     how we collect and use your information.
                   </p>
                   <h3 className="text-foreground font-semibold mt-6 mb-2">

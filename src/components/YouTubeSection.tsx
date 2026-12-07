@@ -8,7 +8,7 @@
 
 // export const YouTubeSection = () => {
 //   const [channelStats, setChannelStats] = useState({
-//     name: "BrajBuzz Tech",
+//     name: "R-BrajBuzz Tech",
 //     handle: "@BrajBuzzTech",
 //     subscribers: "0",
 //     totalVideos: "0",
@@ -89,7 +89,7 @@
 //           const stats = channel.statistics || {};
           
 //           setChannelStats({
-//             name: channel.snippet.title || 'BrajBuzz Tech',
+//             name: 'R-BrajBuzz Tech',
 //             handle: '@BrajBuzzTech',
 //             subscribers: formatNumber(stats.subscriberCount),
 //             totalVideos: stats.videoCount || '0',
@@ -238,14 +238,9 @@ const CHANNEL_ID = 'UCby31aj160Uc0u59lvUxlsQ';
 
 export const YouTubeSection = () => {
   const [channelStats, setChannelStats] = useState({
-    name: "BrajBuzz Tech",
-    handle: "@BrajBuzzTech",
     subscribers: "0",
     totalVideos: "0",
     totalViews: "0",
-    avatar: "https://yt3.googleusercontent.com/ytc/AIdro_oKq8z7Z0Kzq8z7Z0Kzq8z7Z0Kzq8z7Z0Kzq8z7Z0K=64s64s64s64s64s64s64s64s",
-    banner: "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=1200&q=80",
-    isVerified: true,
   });
   const [featuredVideos, setFeaturedVideos] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -304,7 +299,7 @@ export const YouTubeSection = () => {
         // 1. Channel data
         console.log('📺 Fetching channel...');
         const channelResponse = await fetch(
-          `https://www.googleapis.com/youtube/v3/channels?part=snippet,statistics&id=${CHANNEL_ID}&key=${YOUTUBE_API_KEY}`
+          `https://www.googleapis.com/youtube/v3/channels?part=statistics&id=${CHANNEL_ID}&key=${YOUTUBE_API_KEY}`
         );
         
         if (!channelResponse.ok) {
@@ -319,14 +314,9 @@ export const YouTubeSection = () => {
           const stats = channel.statistics || {};
           
           setChannelStats({
-            name: channel.snippet.title || 'BrajBuzz Tech',
-            handle: '@BrajBuzzTech',
             subscribers: formatNumber(stats.subscriberCount),
             totalVideos: stats.videoCount || '0',
             totalViews: formatNumber(stats.viewCount),
-            avatar: channel.snippet.thumbnails?.default?.url || channelStats.avatar,
-            banner: channelStats.banner,
-            isVerified: true,
           });
         }
 
@@ -428,10 +418,14 @@ export const YouTubeSection = () => {
         <div className="bg-gradient-to-b from-gray-900/50 to-black rounded-3xl p-8 mb-12 border border-gray-800/50">
           <div className="flex flex-col lg:flex-row items-start lg:items-center gap-6">
             <div className="w-24 h-24 lg:w-32 lg:h-32 rounded-full ring-4 ring-red-600/30 shadow-2xl flex-shrink-0">
-              <img src={channelStats.avatar} alt="Channel" className="w-full h-full object-cover rounded-full" />
+              <img
+                src="/images/r-brajbuzz-tech.png"
+                alt=""
+                className="w-full h-full object-contain rounded-full"
+              />
             </div>
             <div className="flex-1">
-              <h3 className="text-2xl lg:text-3xl font-bold text-white mb-2">{channelStats.name}</h3>
+              <h3 className="text-2xl lg:text-3xl font-bold text-white mb-2">R-BrajBuzz Tech</h3>
               <div className="flex flex-wrap items-center gap-4 text-sm text-gray-400 mb-4">
                 <span className="text-red-400 font-semibold">{channelStats.subscribers} subscribers</span>
                 <span>•</span>

@@ -75,7 +75,7 @@ export const OurStorySection = () => {
         {/* Section Header */}
         <div className="max-w-4xl mx-auto text-center mb-20">
           <span className="inline-block px-4 py-2 bg-primary/10 text-primary rounded-full text-sm font-medium mb-6">
-            Why BrajBuzz Tech Exists
+            Why R-BrajBuzz Tech Exists
           </span>
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold mb-8 leading-tight">
             Honest Reviews for{" "}
@@ -83,7 +83,7 @@ export const OurStorySection = () => {
           </h2>
           <p className="text-lg md:text-xl text-muted-foreground leading-relaxed max-w-3xl mx-auto">
             In a world flooded with paid promotions and biased opinions, finding trustworthy tech advice is harder than ever. 
-            We started BrajBuzz Tech because <strong className="text-foreground">you deserve better</strong> — real insights from real testing, 
+            We started R-BrajBuzz Tech because <strong className="text-foreground">you deserve better</strong> — real insights from real testing,
             helping everyday people make purchases they won't regret.
           </p>
         </div>
@@ -217,7 +217,7 @@ export const OurStorySection = () => {
               in real life, not in labs."
             </p>
             <p className="mt-4 font-semibold text-foreground">
-              — The BrajBuzz Tech Team
+              — The R-BrajBuzz Tech Team
             </p>
           </div>
         </div>
